@@ -4,7 +4,7 @@ const app=document.getElementById('app'),slide=document.getElementById('slide'),
 let index=0,locked=false,startY=null,startX=null;
 function render(){
  const item=messages[index]||{};const gift=item.type==='gift';app.classList.toggle('gift',gift);
- message.textContent=item.title||'';subtitle.textContent=item.subtitle||'';emoji.textContent=item.emoji||(gift?'✈️':'💀');
+message.textContent=item.title||'';subtitle.textContent=item.subtitle||'';emoji.textContent=item.emoji||'💀';
  hint.textContent=gift?'↑ Scorri a tuo rischio':'↑ Scorri verso l’alto';
  const hasImage=item.image&&typeof item.image==='string';
  slide.classList.toggle('has-image',Boolean(hasImage));
