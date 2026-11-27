@@ -10,7 +10,7 @@ window.GIFT_MESSAGES = [
   {"emoji":"🎶","title":"Al Martelli: non canti","image":"photos/4ff2d7b6-fc86-4e6b-816e-555dafe9040d.JPG"},
   {"emoji":"🙌🏻","title":"Alza: quelle cazzo di mani","image":"photos/5f207a41-c806-4f64-916d-f3da378042e2.JPG"},
   {"emoji":"🧃","title":"Shotta: quel camparino","image":"photos/640e9412-864e-4bf6-a83c-25fe5f07066f.JPG"},
-  {"emoji":"🤤","title":"Guarda in basso: Ale ti ha fatto un pompino","image":"photos/6798A534-FF2D-46A0-B7B5-EF6A4AFF8AB4.GIF"},
+  {"emoji":"🤤","title":"Guarda in basso: Ferra ti ha fatto un pompino","image":"photos/6798A534-FF2D-46A0-B7B5-EF6A4AFF8AB4.GIF"},
   {"emoji":"❌","title":"In squadra: non fai neanche il tuo","image":"photos/6C9C4EBA-693D-45D0-B455-893A9E85A7F3.GIF"},
   {"emoji":"🗑️","title":"Il basket: non è il tuo sport","image":"photos/848077d7-7c48-4a7a-b30e-c8061471f94e.JPG"},
   {"emoji":"⛹🏻‍♂️","title":"Ti esalti: per un tiro libero segnato","image":"photos/bfcd7e73-0757-4dc8-aa6f-80565b9b158c.JPG"},
