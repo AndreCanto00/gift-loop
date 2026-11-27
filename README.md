@@ -1,23 +1,47 @@
-# Regalo Loop 🎁
+# Gift Loop — versione 20 schermate
 
-Web app statica con swipe verticale a senso unico, loop e una schermata regalo da 600 euro.
+Web app statica con **20 schermate**, swipe verticale a senso unico e loop. Il regalo da 600 € è nella **schermata 19** (indice 18) e la 20 è l'ultima presa in giro prima del reset.
 
-## Pubblicazione con GitHub Pages
-1. Crea un repository **pubblico** GitHub con un nome poco riconoscibile.
-2. Carica nella root del repository **solo** `index.html`, `style.css`, `app.js`, `messages.js` e `.nojekyll`. Non caricare `editor.html`.
-3. Apri `Settings` → `Pages` → `Build and deployment` → `Deploy from a branch` → `main` → `/(root)` → `Save`.
-4. Il sito sarà su `https://TUO-USERNAME.github.io/NOME-REPOSITORY/`.
-5. Apri quel link dal telefono e crea il QR con il generatore QR del browser o uno strumento QR affidabile. Nel QR inserisci l'URL finale GitHub Pages, non il link del repository.
-6. Prova tutto da un altro telefono prima di stampare. Il QR non deve cambiare se aggiorni le frasi.
+## Aggiornamento del repository esistente
 
-## Modifica degli insulti
-- Tieni `editor.html` sul computer nella stessa cartella di `messages.js`.
-- Apri `editor.html` nel browser (se il browser blocca gli script da file locali, esegui `python3 -m http.server 8000` e visita `http://localhost:8000/editor.html`).
-- Modifica i testi e premi **Scarica messages.js**.
-- Su GitHub sostituisci `messages.js` con il file scaricato, fai commit e attendi la pubblicazione.
-- La schermata regalo si modifica dall'editor come le altre.
+Repository: https://github.com/AndreCanto00/gift-loop
 
-## Attenzione
-- È un sito statico: ogni persona può vedere il sorgente e scoprire il regalo. Il loop è una gag, non un blocco di sicurezza.
-- Se il browser ricarica, il percorso riparte dalla prima schermata. Non c'è contatore visibile.
-- Lo swipe funziona verso l'alto; il ritorno all'inizio avviene dopo l'ultima schermata.
+Sostituisci nella root del repository i file: `index.html`, `style.css`, `app.js`, `messages.js`. Se vuoi le foto, crea la cartella `photos/` e caricale lì. `editor.html` va tenuto SOLO in locale.
+
+Metodo da Mac (se hai già Git):
+
+```bash
+git clone https://github.com/AndreCanto00/gift-loop.git
+cd gift-loop
+# Copia qui i quattro file aggiornati dall'archivio ZIP
+# Per le foto, crea photos e inseriscile qui
+mkdir -p photos
+git add index.html style.css app.js messages.js photos
+git commit -m "20 schermate, cruciverba e foto opzionali"
+git push origin main
+```
+
+Oppure carica/sostituisci i file su GitHub via browser e fai commit. Non occorre rigenerare il QR code.
+
+## Come aggiungere foto
+
+1. Carica immagini JPG/PNG/WebP in una cartella `photos/` nella root (per esempio `photos/tremiti.jpg`).
+2. Apri `editor.html` sul computer nella stessa cartella di `messages.js` (se occorre usa `python3 -m http.server 8000` e apri `http://localhost:8000/editor.html`).
+3. Nel campo **Foto** della schermata desiderata digita `photos/tremiti.jpg`.
+4. Premi **Scarica messages.js** e sostituisci il file su GitHub.
+5. Ricorda di caricare anche i file immagine nella cartella `photos/` di GitHub.
+
+Se vuoi cambiare solo le frasi, puoi modificare direttamente `messages.js` su GitHub, preservando le virgolette e i campi JSON.
+
+## Sito e QR code
+
+Il sito (una volta abilitato GitHub Pages) è https://andrecanto00.github.io/gift-loop/
+Il QR code già stampato per questo URL continua a funzionare.
+
+GitHub Pages: Settings → Pages → Deploy from a branch → main / (root). Dopo il push verifica il deployment su Actions/Pages.
+
+## Note
+
+- Non pubblicare foto private senza il permesso delle persone ritratte.
+- Nessuna barra di avanzamento. La navigazione torna automaticamente alla prima schermata dopo l'ultima.
+- Il codice è pubblico: il destinatario può tecnicamente ispezionare i testi e scoprire il regalo.
