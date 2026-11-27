@@ -6,7 +6,7 @@ window.GIFT_MESSAGES = [
   {"emoji":"💩","title":"Bevi: COME UN CESSO.","subtitle":"Cento Campari dal cinese e ancora non diventi simpatico. Solo più rincoglionito.","image":"photos/35240683-96be-4696-9c1b-7e2ea6f5188f.JPG"},
   {"emoji":"🪦","title":"Cucini: DI MERDA.","subtitle":"Non riesci neanche a sciogliere la fontina. Sei inutile pure davanti a un fornello.","image":"photos/3a69cf09-b124-410f-a60e-ac033661e221.JPG"},
   {"emoji":"💀","title":"In vacanza: SEI UN COGLIONE.","subtitle":"Alle Tremiti ti sei squarciato una gamba. Pure gli scogli ti prendono a schiaffi.","image":"photos/96d5d66f-47ca-4ea6-b940-1daeeed04f79.JPG"},
-  {"emoji":"🪦","title":"A San Siro: ROMPI IL CAZZO.","subtitle":"Non canti, fischi e fai partire le risse. Sei la parte peggiore dello stadio.","image":"photos/3ed252ba-4d75-4d07-a184-10689798451c.JPG"},
+  {"emoji":"🪦","title":"Al Martelli: ROMPI IL CAZZO.","subtitle":"Non canti, fischi e fai partire le risse. Sei la parte peggiore dello stadio.","image":"photos/3ed252ba-4d75-4d07-a184-10689798451c.JPG"},
   {"emoji":"💩","title":"In bici: FAI CAGARE.","subtitle":"Due ruote sono troppe per il tuo cervello di merda. Pedala e non rompere il cazzo.","image":"photos/4ff2d7b6-fc86-4e6b-816e-555dafe9040d.JPG"},
   {"emoji":"🪦","title":"Ti esalti: PER I TIRI LIBERI.","subtitle":"Hai il carisma di un timeout e l'adrenalina di una boccia. Che vita di merda.","image":"photos/5f207a41-c806-4f64-916d-f3da378042e2.JPG"},
   {"emoji":"💩","title":"Di cinema: NON CAPISCI UN CAZZO.","subtitle":"Guardi Mostri contro Alieni a ripetizione e poi fai pure il critico. Imbecille.","image":"photos/640e9412-864e-4bf6-a83c-25fe5f07066f.JPG"},
